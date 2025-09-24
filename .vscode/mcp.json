@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "automated-testing-suite": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["./build/index.js"]
+    }
+  }
+}
